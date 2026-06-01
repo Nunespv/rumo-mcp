@@ -19,7 +19,7 @@ import { valueSnapshot } from "./valuation.js";
  * snapshot-shaped points) and a cash-flow ledger. The vault layer owns the
  * orchestration (getPerformance reads the monthly reports/).
  *
- * Per-period return uses the original Rumo_app's formula, over TOTAL
+ * Per-period return uses the original app's formula, over TOTAL
  * portfolio value (priced positions + base-currency cash), not priced-NAV
  * alone — a deposit that lands in cash raises total value, so the cash-flow
  * adjustment only nets out cleanly when both sides use the same total:

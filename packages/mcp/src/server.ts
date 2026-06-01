@@ -865,7 +865,7 @@ export function createRumoMcpServer(options: RumoMcpServerOptions): McpServer {
       title: "Get Performance",
       annotations: { readOnlyHint: true, openWorldHint: false },
       description:
-        "Performance series across all snapshots: NAV trend, per-period cash-flow-adjusted return (the original Rumo_app formula), composition history. Returns structured data plus a constant rendered table.",
+        "Performance series across all snapshots: NAV trend, per-period cash-flow-adjusted return (the original app formula), composition history. Returns structured data plus a constant rendered table.",
       inputSchema: z.object({})
     },
     async () => {

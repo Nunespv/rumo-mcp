@@ -698,7 +698,7 @@ Purpose:
 
 Compute the performance series across every **End-of-Month report** (not interim
 price snapshots) — total-value trend, per-period cash-flow-adjusted return (the
-original Rumo_app formula:
+original app formula:
 `investment_return = end_value − start_value − net_cashflows`), and composition
 history (factor weights over the series). "Value" here is total portfolio value
 (priced positions + base-currency cash), so a deposit landing in cash nets out
