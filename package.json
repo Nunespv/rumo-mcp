@@ -1,0 +1,28 @@
+{
+  "name": "rumo-mcp",
+  "version": "0.2.1",
+  "description": "Rumo — a local-first financial-memory vault, packaged as a Claude Desktop Extension (MCP server).",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "Pedro Nunes",
+    "url": "https://github.com/Nunespv"
+  },
+  "homepage": "https://github.com/Nunespv/rumo-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nunespv/rumo-mcp.git"
+  },
+  "scripts": {
+    "build": "pnpm --recursive build",
+    "test": "pnpm --recursive test",
+    "typecheck": "pnpm --recursive typecheck",
+    "build:extension": "pnpm --filter @rumo/core build && pnpm --filter @rumo/mcp build:extension",
+    "pack:mcpb": "pnpm dlx @anthropic-ai/mcpb pack packages/mcp/extension packages/mcp/rumo.mcpb"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.33.0"
+}

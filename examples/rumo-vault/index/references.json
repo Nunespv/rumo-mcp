@@ -1,0 +1,104 @@
+{
+  "schema": "rumo.reference_index.v1",
+  "generated_at": "2026-05-22T21:41:43.879Z",
+  "references": [
+    {
+      "id": "book:current",
+      "type": "book",
+      "title": "Current Book",
+      "status": "accepted",
+      "path": "book/current.json",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "decision:2026-05-15-hold-btc",
+      "type": "decision",
+      "title": "Hold BTC But Review Concentration",
+      "status": "accepted",
+      "path": "decisions/2026-05-15-hold-btc.md",
+      "updated_at": "2026-05-15"
+    },
+    {
+      "id": "position:aapl",
+      "type": "position",
+      "title": "AAPL Position",
+      "status": "accepted",
+      "path": "book/current.json",
+      "json_pointer": "/positions/0",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "position:btc",
+      "type": "position",
+      "title": "BTC Position",
+      "status": "accepted",
+      "path": "book/current.json",
+      "json_pointer": "/positions/1",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "proposal:2026-05-15-risk-balance",
+      "type": "proposal",
+      "title": "Review BTC Concentration Risk",
+      "status": "proposed",
+      "path": "proposals/2026-05-15-risk-balance.md",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "report:2026-05",
+      "type": "report",
+      "title": "EoM Report 2026-05",
+      "status": "accepted",
+      "path": "reports/2026-05.json",
+      "updated_at": "2026-05-31T00:00:00Z"
+    },
+    {
+      "id": "review:2026-W20",
+      "type": "review",
+      "title": "Week 20 Review",
+      "status": "accepted",
+      "path": "reviews/2026-W20-review.md",
+      "updated_at": "2026-05-15"
+    },
+    {
+      "id": "run:2026-05-15-jawz-understand-book",
+      "type": "run",
+      "title": "Jawz Understand Book Run",
+      "status": "recorded",
+      "path": "runs/2026-05-15-jawz-understand-book.md",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "snapshot:2026-05-15",
+      "type": "snapshot",
+      "title": "Book Snapshot 2026-05-15",
+      "status": "accepted",
+      "path": "snapshots/2026-05-15.json",
+      "updated_at": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "source:fed-may-2026",
+      "type": "source",
+      "title": "Example Federal Reserve May 2026 Note",
+      "status": "accepted",
+      "path": "sources/fed-may-2026.md",
+      "updated_at": "2026-05-15"
+    },
+    {
+      "id": "thesis:aapl",
+      "type": "thesis",
+      "title": "Apple Quality Compounder Thesis",
+      "status": "accepted",
+      "path": "theses/aapl.md",
+      "updated_at": "2026-05-15"
+    },
+    {
+      "id": "thesis:btc",
+      "type": "thesis",
+      "title": "Bitcoin Scarcity And Monetary Optionality Thesis",
+      "status": "accepted",
+      "path": "theses/btc.md",
+      "updated_at": "2026-05-15"
+    }
+  ]
+}

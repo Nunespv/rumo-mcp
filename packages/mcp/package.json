@@ -1,0 +1,32 @@
+{
+  "name": "@rumo/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Rumo.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "rumo-mcp": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:extension": "node build-extension.mjs",
+    "test": "pnpm --filter @rumo/core build && pnpm build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@rumo/core": "workspace:*",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "rumo.book.v1",
+  "id": "book:current",
+  "status": "accepted",
+  "as_of": "2026-05-15",
+  "base_currency": "USD",
+  "source": "manual",
+  "created_at": "2026-05-15T00:00:00Z",
+  "updated_at": "2026-05-15T00:00:00Z",
+  "positions": [
+    {
+      "id": "position:aapl",
+      "status": "accepted",
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "asset_class": "equity",
+      "quantity": 12,
+      "currency": "USD",
+      "cost_basis": 160.25,
+      "thesis_ref": "thesis:aapl",
+      "tags": ["quality", "mega-cap"]
+    },
+    {
+      "id": "position:btc",
+      "status": "accepted",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "asset_class": "crypto",
+      "quantity": 0.35,
+      "currency": "USD",
+      "cost_basis": 58000,
+      "thesis_ref": "thesis:btc",
+      "tags": ["scarcity", "macro"]
+    }
+  ],
+  "cash": [
+    {
+      "currency": "USD",
+      "amount": 5000
+    }
+  ],
+  "notes": "Example placeholder book for Moonshot vault design."
+}

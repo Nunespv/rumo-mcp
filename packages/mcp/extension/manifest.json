@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.3",
+  "name": "rumo",
+  "display_name": "Rumo",
+  "version": "0.2.1",
+  "description": "Local-first financial-memory vault. Talk to Claude about your portfolio — record holdings, theses, and decisions; value the book; track factor exposure. Your data stays in your own files (point the vault at an iCloud/Dropbox folder to sync across devices). Pricing and macro ride on the Jawz connector.",
+  "icon": "icon.png",
+  "author": {
+    "name": "Pedro Nunes",
+    "url": "https://github.com/Nunespv"
+  },
+  "homepage": "https://github.com/Nunespv/rumo-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nunespv/rumo-mcp.git"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.mjs", "--vault", "${user_config.vault_path}"],
+      "env": {}
+    }
+  },
+  "user_config": {
+    "vault_path": {
+      "type": "directory",
+      "title": "Vault folder",
+      "description": "Where your Rumo book lives. Point it at a folder inside iCloud Drive or Dropbox to sync across your devices. Created automatically if the folder is empty.",
+      "required": true,
+      "default": "${HOME}/rumo-vault"
+    }
+  }
+}
